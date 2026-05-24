@@ -25,3 +25,6 @@ yarn-debug.log*
 
 # vercel
 .vercel
+
+# claude code runtime
+.claude/
